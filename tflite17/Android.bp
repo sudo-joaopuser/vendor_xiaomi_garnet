@@ -1,0 +1,21 @@
+cc_prebuilt_library_shared {
+    name: "libtfla17",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["libtfla17.so"],
+            shared_libs: [
+                "liblog",
+                "libtextclassifier_hash",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    system_ext_specific: true,
+}

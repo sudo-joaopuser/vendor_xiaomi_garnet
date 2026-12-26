@@ -2126,6 +2126,7 @@ PRODUCT_PACKAGES += \
     libqti-iopd-client_system \
     libqti-perfd-client_system \
     libqti_performance \
+    libtfla17 \
     libqti_workloadclassifiermodel \
     libskewknob_system \
     libsmomoconfig.qti \

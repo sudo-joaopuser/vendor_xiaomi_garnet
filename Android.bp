@@ -35838,7 +35838,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libbase",
-                "libtflite",
+                "libtfla17",
                 "libc++",
                 "libc",
                 "libm",
